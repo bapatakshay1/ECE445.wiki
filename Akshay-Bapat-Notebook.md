@@ -1,7 +1,8 @@
 Akshay Bapat Notebook
 Table of Contents
-1. Week 1
-2. Week 2
+1. Week 1(2/6-2/13)Design Proposal due 2/9
+2. Week 2(2/14-2/21)
+3. Week 3(2/21-2/28)Design document due 2/23 Team Contract 2/24
 
 
 2/06/2023
@@ -32,3 +33,7 @@ What li-ion battery is required? Build circuit on kiCad and find out how to test
 Someone proof-read the schematic 
 Sunday start work on documentation and complete by tuesday sent to TA for verification 
 -Akshay 
+
+2/18/2023
+- met with teammates and discussed
+- began work on design document
