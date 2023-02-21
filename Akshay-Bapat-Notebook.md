@@ -25,7 +25,9 @@ as detailed as you can.
 
 2/16/2023
 -Had team meeting and delegated work to teammates. The following is what we wish to complete for our meeting on Saturday and beyond.
+
 **Goals**:Next meeting 2pm saturday grainger 4th floor
+
 ESP 32 module build kiCad schematic- vibhav
 What li-ion battery is required? Build circuit on kiCad and find out how to test 
 -Complete tolerance analysis and build chart -detailed documentation on how it connects to the other modules on our pcb -varun
