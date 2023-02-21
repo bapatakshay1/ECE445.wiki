@@ -18,7 +18,7 @@ Main issues we saw with our project
 as detailed as you can.
 
 2/13/2023
--Created most of the schematic for the pcb. Will include the Li-Ion Charging capabilities. BNO055 is a 9 axis module that has already been created making makerfab. But I took initiative in finding the schematic for the design and replicating it onto Kicad. I only have an issue now with the esp32 moudle. This module will work on relaying GPS information and our data via bluetooth. I have yet to find the schematic online. I have also begun compiling a parts list that we will need for the project. 
+* Created most of the schematic for the pcb. Will include the Li-Ion Charging capabilities. BNO055 is a 9 axis module that has already been created making makerfab. But I took initiative in finding the schematic for the design and replicating it onto Kicad. I only have an issue now with the esp32 moudle. This module will work on relaying GPS information and our data via bluetooth. I have yet to find the schematic online. I have also begun compiling a parts list that we will need for the project. 
 -Akshay Bapat
 
 <img width="845" alt="Screen Shot 2023-02-16 at 12 51 11 PM" src="https://user-images.githubusercontent.com/54824917/219460876-44369d33-3b76-463f-9abe-2f063e87df02.png">
