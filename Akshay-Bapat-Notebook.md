@@ -40,4 +40,7 @@ We divided up all of our work and discussed Vibhav would work on the Esp32 modul
 <img width="515" alt="Screen Shot 2023-02-21 at 4 30 31 PM" src="https://user-images.githubusercontent.com/54824917/220473466-cf96f317-e140-4e83-8486-ac133b6d2f39.png">
 -Akshay Bapat
 
+2/21/2023
+We went over design document and want to improve the requirement and verification parts in our proposal. We have the following ESP32 with DWM1000 module included in our circuit. After meeting with our TA we will also go over our part list and KICAD schematic that we can send out today.
+<img width="423" alt="Screen Shot 2023-02-21 at 4 35 57 PM" src="https://user-images.githubusercontent.com/54824917/220475338-6cdd9868-d9ed-4ffe-9aa9-cbff60256a47.png">
 
