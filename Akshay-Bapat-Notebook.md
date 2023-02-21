@@ -35,5 +35,9 @@ Sunday start work on documentation and complete by tuesday sent to TA for verifi
 -Akshay 
 
 2/18/2023
-- met with teammates and discussed
 - began work on design document
+We divided up all of our work and discussed Vibhav would work on the Esp32 module and Varun on the Lithium Ion Charging module. I would be charged with revising all the subsystems/intro/ schedule/ labor costs/ and parts list. I created the following image as visual aid. 
+<img width="515" alt="Screen Shot 2023-02-21 at 4 30 31 PM" src="https://user-images.githubusercontent.com/54824917/220473466-cf96f317-e140-4e83-8486-ac133b6d2f39.png">
+-Akshay Bapat
+
+
