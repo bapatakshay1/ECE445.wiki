@@ -5,25 +5,25 @@ Table of Contents
 3. Week 3(2/21-2/28)Design document due 2/23 Team Contract 2/24
 
 
-2/06/2023
+**2/06/2023**
 - Group met to work on the 445 team proposal for our footballytics project. We went over design requirements and revised our block diagram while creating detailed weekly checkpoints and goals we wish to achieve. 
 - We were able to complete a rough draft proposal including Problem and Solution Statements, Block Diagram, Design subsystem overviews, and an Ethics/Safety portion.
 
 Akshay Bapat
 
-2/07/2023
+**2/07/2023**
 - Will be meeting with the TA to go over roughdraft for the proposal-deadline for the proposal is Thursday Feb 9th.
 Main issues we saw with our project
 -creating the enclosure. remember to have pictures when you work on the project and include in the notes"
 as detailed as you can.
 
-2/13/2023
+**2/13/2023**
 * Created most of the schematic for the pcb. Will include the Li-Ion Charging capabilities. BNO055 is a 9 axis module that has already been created making makerfab. But I took initiative in finding the schematic for the design and replicating it onto Kicad. I only have an issue now with the esp32 moudle. This module will work on relaying GPS information and our data via bluetooth. I have yet to find the schematic online. I have also begun compiling a parts list that we will need for the project. 
 -Akshay Bapat
 
 <img width="845" alt="Screen Shot 2023-02-16 at 12 51 11 PM" src="https://user-images.githubusercontent.com/54824917/219460876-44369d33-3b76-463f-9abe-2f063e87df02.png">
 
-2/16/2023
+**2/16/2023**
 -Had team meeting and delegated work to teammates. The following is what we wish to complete for our meeting on Saturday and beyond.
 
 **Goals**:Next meeting 2pm saturday grainger 4th floor
@@ -36,25 +36,33 @@ Someone proof-read the schematic
 Sunday start work on documentation and complete by tuesday sent to TA for verification 
 -Akshay 
 
-2/18/2023
+**2/18/2023**
 - began work on design document.
 - We divided up all of our work and discussed Vibhav would work on the Esp32 module and Varun on the Lithium Ion Charging module. I would be charged with revising all the subsystems/intro/ schedule/ labor costs/ and parts list. I created the following image as visual aid. 
 -Akshay Bapat
 
 <img width="515" alt="Screen Shot 2023-02-21 at 4 30 31 PM" src="https://user-images.githubusercontent.com/54824917/220473466-cf96f317-e140-4e83-8486-ac133b6d2f39.png">
 
-2/21/2023
+**2/21/2023**
 - We went over design document and want to improve the requirement and verification parts in our proposal. We have the following ESP32 with DWM1000 module included in our circuit. 
 
 <img width="423" alt="Screen Shot 2023-02-21 at 4 35 57 PM" src="https://user-images.githubusercontent.com/54824917/220475338-6cdd9868-d9ed-4ffe-9aa9-cbff60256a47.png">
 
 **Goal:** After meeting with our TA we will also go over our part list and KICAD schematic that we can send out today.
 
-4/21/2023
+**4/21/2023**
 Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32
 
-4/23/2023
-[IMG_4134.pdf](https://github.com/bapatakshay1/ECE445/files/11369637/IMG_4134.pdf)
+**4/23/2023**
+We spent a significant amount of time today trying to make sure our adelay factors were accurate in respect to each tag. In the images below you can see us tracking the distance between tag and anchor, checking the readings and then using a physical tape major to check how accurate each tag was. We would track this data across multiple adelay factors to see which one was the most accurate.
+
+<img width="514" alt="Screen Shot 2023-05-01 at 11 37 38 PM" src="https://user-images.githubusercontent.com/54824917/235580493-4ab1390d-b5c8-47d7-b75c-967b6dcbc76a.png">
+<img width="505" alt="Screen Shot 2023-05-01 at 11 38 35 PM" src="https://user-images.githubusercontent.com/54824917/235580463-6ecb07d8-2eb0-47ba-85a7-80ce5cf97fc0.png">
+<img width="510" alt="Screen Shot 2023-05-01 at 11 38 17 PM" src="https://user-images.githubusercontent.com/54824917/235580481-fc53c709-5736-412f-b133-12ea8be05732.png">
+<img width="461" alt="Screen Shot 2023-05-01 at 11 38 01 PM" src="https://user-images.githubusercontent.com/54824917/235580483-fe8100bb-78b3-47ec-9782-6b91fede0e16.png">
+<img width="323" alt="Screen Shot 2023-05-01 at 11 41 22 PM" src="https://user-images.githubusercontent.com/54824917/235580764-a727ffdb-ecfa-426e-841b-46fb54c944ff.png">
+
+
 
 4/24/2023
 We were able to complete the presentation today. We wanted to demonstrate a strong level of effort despite not having our PCB order completed due to a different TA's mistake. As a result we spent time creating enclosures for our TAGS. Our anchor piece would then triangulate its location based on the other TAG positions. 
