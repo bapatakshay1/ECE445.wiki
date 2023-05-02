@@ -58,8 +58,17 @@ Sunday start work on documentation and complete by tuesday sent to TA for verifi
 
 **Goal:** After meeting with our TA we will also go over our part list and KICAD schematic that we can send out today.
 
+**3/20/2023**
+We were now under pressure to submit our PCB order. Although it had passed audit submission before we were unable to get in our order before Spring Break and the first order deadline. TA Zhang was busy on the 22nd date and as such we sent our PCB order to Vishal Dayalan to complete our order request. Because we had sent him the email in person he was able to acknowledge that he had received our email for the PCB order. Now we wait to get our PCB 
+<img width="638" alt="Screen Shot 2023-05-02 at 12 01 05 AM" src="https://user-images.githubusercontent.com/54824917/235582953-b7a82c3a-7445-4701-9a18-ee2ec49463a8.png">
+
+
 **4/21/2023**
-Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32
+Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32. Using some sample data from the IMU i was able to create different graphs which would help us better understand the sensor data being outputted in serial 
+![image](https://user-images.githubusercontent.com/54824917/235584512-e5760f0a-7bac-459f-82b4-d630410c8474.png)
+![image](https://user-images.githubusercontent.com/54824917/235584530-880b6485-eae6-4eb7-a0de-12b529a0cfc0.png)
+![image](https://user-images.githubusercontent.com/54824917/235584550-1b7ac355-b002-4d66-a089-c842ef51ac84.png)
+
 
 **4/23/2023**
 We spent a significant amount of time today trying to make sure our adelay factors were accurate in respect to each tag. In the images below you can see us tracking the distance between tag and anchor, checking the readings and then using a physical tape major to check how accurate each tag was. We would track this data across multiple adelay factors to see which one was the most accurate.
