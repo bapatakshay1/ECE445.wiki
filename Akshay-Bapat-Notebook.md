@@ -61,19 +61,19 @@ Sunday start work on documentation and complete by tuesday sent to TA for verifi
 **Goal:** After meeting with our TA we will also go over our part list and KICAD schematic that we can send out today.
 
 **3/20/2023**
-We were now under pressure to submit our PCB order. Although it had passed audit submission before we were unable to get in our order before Spring Break and the first order deadline. TA Zhang was busy on the 22nd date and as such we sent our PCB order to Vishal Dayalan to complete our order request. Because we had sent him the email in person he was able to acknowledge that he had received our email for the PCB order. Now we wait to get our PCB 
+- We were now under pressure to submit our PCB order. Although it had passed audit submission before we were unable to get in our order before Spring Break and the first order deadline. TA Zhang was busy on the 22nd date and as such we sent our PCB order to Vishal Dayalan to complete our order request. Because we had sent him the email in person he was able to acknowledge that he had received our email for the PCB order. Now we wait to get our PCB 
 <img width="638" alt="Screen Shot 2023-05-02 at 12 01 05 AM" src="https://user-images.githubusercontent.com/54824917/235582953-b7a82c3a-7445-4701-9a18-ee2ec49463a8.png">
 
 
 **4/21/2023**
-Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32. Using some sample data from the IMU i was able to create different graphs which would help us better understand the sensor data being outputted in serial 
+-Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32. Using some sample data from the IMU i was able to create different graphs which would help us better understand the sensor data being outputted in serial 
 ![image](https://user-images.githubusercontent.com/54824917/235584512-e5760f0a-7bac-459f-82b4-d630410c8474.png)
 ![image](https://user-images.githubusercontent.com/54824917/235584530-880b6485-eae6-4eb7-a0de-12b529a0cfc0.png)
 ![image](https://user-images.githubusercontent.com/54824917/235584550-1b7ac355-b002-4d66-a089-c842ef51ac84.png)
 
 
 **4/23/2023**
-We spent a significant amount of time today trying to make sure our adelay factors were accurate in respect to each tag. In the images below you can see us tracking the distance between tag and anchor, checking the readings and then using a physical tape major to check how accurate each tag was. We would track this data across multiple adelay factors to see which one was the most accurate.
+-We spent a significant amount of time today trying to make sure our adelay factors were accurate in respect to each tag. In the images below you can see us tracking the distance between tag and anchor, checking the readings and then using a physical tape major to check how accurate each tag was. We would track this data across multiple adelay factors to see which one was the most accurate.
 
 <img width="514" alt="Screen Shot 2023-05-01 at 11 37 38 PM" src="https://user-images.githubusercontent.com/54824917/235580493-4ab1390d-b5c8-47d7-b75c-967b6dcbc76a.png">
 <img width="505" alt="Screen Shot 2023-05-01 at 11 38 35 PM" src="https://user-images.githubusercontent.com/54824917/235580463-6ecb07d8-2eb0-47ba-85a7-80ce5cf97fc0.png">
@@ -84,15 +84,15 @@ We spent a significant amount of time today trying to make sure our adelay facto
 
 
 **4/24/2023**
-We were able to complete the presentation today. We wanted to demonstrate a strong level of effort despite not having our PCB order completed due to a different TA's mistake. As a result we spent time creating enclosures for our TAGS. Our anchor piece would then triangulate its location based on the other TAG positions. 
+-We were able to complete the presentation today. We wanted to demonstrate a strong level of effort despite not having our PCB order completed due to a different TA's mistake. As a result we spent time creating enclosures for our TAGS. Our anchor piece would then triangulate its location based on the other TAG positions. 
 
 
 **4/25/2023**
 
-We had our TA and Professor presentations today. Before the presentation we spent a lot of time revising our presentation and what points we would be going over during the presentation. I spent time working on the IMU code with Vibhav to print out the data in a real-time format. We were able to figure out a way to connect our serial data into python and print out real-time gyroscope data/tracking data on the same screen.
+-We had our TA and Professor presentations today. Before the presentation we spent a lot of time revising our presentation and what points we would be going over during the presentation. I spent time working on the IMU code with Vibhav to print out the data in a real-time format. We were able to figure out a way to connect our serial data into python and print out real-time gyroscope data/tracking data on the same screen.
 
 <img width="449" alt="Screen Shot 2023-05-01 at 11 35 51 PM" src="https://user-images.githubusercontent.com/54824917/235580119-e83992d0-b8c8-4757-b947-9f82bab94fa1.png">
 
 
 **5/1/2023**
-We completed our [final presentation](https://docs.google.com/presentation/d/1txAQsVef2e1SB8WBxu_TSw3RQu3xX1G_/edit?usp=sharing&ouid=101048404077109730480&rtpof=true&sd=true) which we will be demoing on 5/2/2023. We met up at Grainger for 3-4 hours to discuss what points each member would say at the presentation and we went over what remaining work needed to be done before ending for the day.
+- We completed our [final presentation](https://docs.google.com/presentation/d/1txAQsVef2e1SB8WBxu_TSw3RQu3xX1G_/edit?usp=sharing&ouid=101048404077109730480&rtpof=true&sd=true) which we will be demoing on 5/2/2023. We met up at Grainger for 3-4 hours to discuss what points each member would say at the presentation and we went over what remaining work needed to be done before ending for the day.
