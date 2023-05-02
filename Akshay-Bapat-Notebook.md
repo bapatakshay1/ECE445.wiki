@@ -49,3 +49,22 @@ Sunday start work on documentation and complete by tuesday sent to TA for verifi
 <img width="423" alt="Screen Shot 2023-02-21 at 4 35 57 PM" src="https://user-images.githubusercontent.com/54824917/220475338-6cdd9868-d9ed-4ffe-9aa9-cbff60256a47.png">
 
 **Goal:** After meeting with our TA we will also go over our part list and KICAD schematic that we can send out today.
+
+4/21/2023
+Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32
+
+4/23/2023
+[IMG_4134.pdf](https://github.com/bapatakshay1/ECE445/files/11369637/IMG_4134.pdf)
+
+4/24/2023
+We were able to complete the presentation today. We wanted to demonstrate a strong level of effort despite not having our PCB order completed due to a different TA's mistake. As a result we spent time creating enclosures for our TAGS. Our anchor piece would then triangulate its location based on the other TAG positions. 
+
+
+4/25/2023
+We had our TA and Professor presentations today. Before the presentation we spent a lot of time revising our presentation and what points we would be going over during the presentation. I spent time working on the IMU code with Vibhav to print out the data in a real-time format. We were able to figure out a way to connect our serial data into python and print out real-time gyroscope data/tracking data on the same screen.
+
+<img width="449" alt="Screen Shot 2023-05-01 at 11 35 51 PM" src="https://user-images.githubusercontent.com/54824917/235580119-e83992d0-b8c8-4757-b947-9f82bab94fa1.png">
+
+
+5/1/2023
+We completed our [final presentation](https://docs.google.com/presentation/d/1txAQsVef2e1SB8WBxu_TSw3RQu3xX1G_/edit?usp=sharing&ouid=101048404077109730480&rtpof=true&sd=true) which we will be demoing on 5/2/2023. We met up at Grainger for 3-4 hours to discuss what points each member would say at the presentation and we went over what remaining work needed to be done before ending for the day.
