@@ -1,9 +1,17 @@
-Akshay Bapat Notebook
-Table of Contents
+****Akshay Bapat Notebook****
+**Table of Contents**
 1. Week 1(2/6-2/13)Design Proposal due 2/9
 2. Week 2(2/14-2/21)
 3. Week 3(2/21-2/28)Design document due 2/23 Team Contract 2/24
-
+4. Week 4(3/1-3/10) First Round Order PCB/Teamwork Evaluation
+5. Spring Break
+6. Week 5(3/20-3/26)Second Round Order
+7. Week 6(3/27-4/2) Third Round Order
+8. Week 7(4/3-4/9) Fourth Round Order
+9. Week 8(4/10-4/16)Fifth Round Order
+10. Week 9(4/17-4/23) Mock Demo
+11. Week 10(4/24-4/30) Final Demo
+12. Week 11(5/2) Final Presentation
 
 **2/06/2023**
 - Group met to work on the 445 team proposal for our footballytics project. We went over design requirements and revised our block diagram while creating detailed weekly checkpoints and goals we wish to achieve. 
