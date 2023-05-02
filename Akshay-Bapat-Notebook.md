@@ -62,8 +62,26 @@ Sunday start work on documentation and complete by tuesday sent to TA for verifi
 
 Spring break and Started work on PCB order and figu
 **3/20/2023**
-- We were now under pressure to submit our PCB order. Although it had passed audit submission before we were unable to get in our order before Spring Break and the first order deadline. TA Zhang was busy on the 22nd date and as such we sent our PCB order to Vishal Dayalan to complete our order request. Because we had sent him the email in person he was able to acknowledge that he had received our email for the PCB order. Now we wait to get our PCB 
+- We were now under pressure to submit our PCB order. Although it had passed audit submission before we were unable to get in our order before Spring Break and the first order deadline. TA Zhang was busy on the 22nd date and as such we sent our PCB order to Vishal Dayalan to complete our order request. Because we had sent him the email in person he was able to acknowledge that he had received our email for the PCB order. Now we wait to get our PCB.
 <img width="638" alt="Screen Shot 2023-05-02 at 12 01 05 AM" src="https://user-images.githubusercontent.com/54824917/235582953-b7a82c3a-7445-4701-9a18-ee2ec49463a8.png">
+
+**3/23/2023**
+- We were informed that all our parts had been delivered and as a result we could start working on breadboarding. 
+- Upon looking at the parts we were sent we found out that all parts have castellated vias which mean the section in which we have to solder are on the bottom of the ESP32 and the DWM1000. This means we would need to use soldering paste and a stencil in order to put the parts onto the board
+
+
+**3/27/2023**
+- We had our weekly meeting with our TA and he had mentioned that today was the review session. We told him we had already sent out our PCB order to Vishal Dayalan and we should be receiving our new PCB order in a couple weeks. Attending the review session we found out that we did not need to build a stencil, this came pre-made with our PCB when we send out the order.
+
+**3/29/2023**
+- Individual progress reports were due today. This did not take that long to complete as we had kept track of all of the work we had done over the month and we were making steady progress on our research for IMU data collection and Arduino Code.
+
+**4/3/2023**
+- We had done a significant amount of research to track IMU data.
+https://learn.sparkfun.com/tutorials/graph-sensor-data-with-python-and-matplotlib/update-a-graph-in-real-time#
+<img width="381" alt="Screen Shot 2023-05-02 at 6 42 59 PM" src="https://user-images.githubusercontent.com/54824917/235808107-3b9bd77d-9088-4e22-a465-876812bc717f.png">
+
+Sample code of being able to take IMU data and print it into plots.
 
 
 **4/21/2023**
@@ -71,6 +89,7 @@ Spring break and Started work on PCB order and figu
 ![image](https://user-images.githubusercontent.com/54824917/235584512-e5760f0a-7bac-459f-82b4-d630410c8474.png)
 ![image](https://user-images.githubusercontent.com/54824917/235584530-880b6485-eae6-4eb7-a0de-12b529a0cfc0.png)
 ![image](https://user-images.githubusercontent.com/54824917/235584550-1b7ac355-b002-4d66-a089-c842ef51ac84.png)
+
 
 
 **4/23/2023**
