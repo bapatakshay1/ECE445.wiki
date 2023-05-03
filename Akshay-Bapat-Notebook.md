@@ -71,7 +71,8 @@ Spring break and Started work on PCB order and figu
 
 
 **3/27/2023**
-- We had our weekly meeting with our TA and he had mentioned that today was the review session. We told him we had already sent out our PCB order to Vishal Dayalan and we should be receiving our new PCB order in a couple weeks. Attending the review session we found out that we did not need to build a stencil, this came pre-made with our PCB when we send out the order.
+- We had our weekly meeting with our TA and he had mentioned that today was the review session. We told him we had already sent out our PCB order to Vishal Dayalan and we should be receiving our new PCB order in a couple weeks. 
+- Attending the review session we found out that we did not need to build a stencil, this came pre-made with our PCB when we send out the order.
 
 **3/29/2023**
 - Individual progress reports were due today. This did not take that long to complete as we had kept track of all of the work we had done over the month and we were making steady progress on our research for IMU data collection and Arduino Code.
@@ -82,10 +83,23 @@ https://learn.sparkfun.com/tutorials/graph-sensor-data-with-python-and-matplotli
 <img width="381" alt="Screen Shot 2023-05-02 at 6 42 59 PM" src="https://user-images.githubusercontent.com/54824917/235808107-3b9bd77d-9088-4e22-a465-876812bc717f.png">
 
 Sample code of being able to take IMU data and print it into plots.
+**4/4/2023**
+- We found out that our order sent to Vishal Dayalan was never actually sent out as he "forgot" and we had to contact Jason Paximadas as a result. Communication with Jason allowed us to understand that their were several issues with our PCB that needed to be addressed.
 
+**4/5/2023**
+- Continued research on the IMU data collection aspects and taking tracking data and printing it onto the serial monitor.
+- Continued conversation with Jason between 4/4-4/5 we were able to complete a rough PCB order that would be sent out in the 4.5th order.
+<img width="564" alt="Screen Shot 2023-05-02 at 6 49 56 PM" src="https://user-images.githubusercontent.com/54824917/235808821-3cd07276-fbb2-47a6-bcca-5545c39cf204.png">
+
+**4/7/2023**
+- It is now 2 weeks until demo and we do not have anything concrete to show our TA or professors during demo and presentation. We take the initiative to buy dev kits which will have the IMU sensor suite and the ESP32 already pre-soldered onto PCBs. Using this we will not have to worry about soldering any of our parts. We will just have to ensure all parts have power and the right wires are connected to the right ports. We buy parts off of this [website](https://www.espressif.com/en/products/devkits). We had spent an extra 20$ on shipping so it would come in a week instead of 2. 
+
+**4/9/2023**
+- We had done more research on 
 
 **4/21/2023**
-- Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32. Using some sample data from the IMU i was able to create different graphs which would help us better understand the sensor data being outputted in serial 
+- Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32. 
+- Using some sample data from the IMU i was able to create different graphs which would help us better understand the sensor data being outputted in serial 
 ![image](https://user-images.githubusercontent.com/54824917/235584512-e5760f0a-7bac-459f-82b4-d630410c8474.png)
 ![image](https://user-images.githubusercontent.com/54824917/235584530-880b6485-eae6-4eb7-a0de-12b529a0cfc0.png)
 ![image](https://user-images.githubusercontent.com/54824917/235584550-1b7ac355-b002-4d66-a089-c842ef51ac84.png)
