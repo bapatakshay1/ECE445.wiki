@@ -60,7 +60,26 @@ Sunday start work on documentation and complete by tuesday sent to TA for verifi
 
 **Goal:** After meeting with our TA we will also go over our part list and KICAD schematic that we can send out today.
 
-Spring break and Started work on PCB order and figu
+Spring break and Started work on PCB order and figures
+**3/8/2023**
+- We have not yet ordered the required resistors and minor parts for our PCB. I have spent most of spring break efforts in designing the PCB. Below we can see a version of what it may look like after it has been completely built.
+
+<img width="502" alt="Screen Shot 2023-05-04 at 3 00 59 PM" src="https://user-images.githubusercontent.com/54824917/236316347-93810ade-07a6-44b0-9a1f-e3ba6f5f7c18.png">
+
+**3/14/2023**
+- We were working on the algorithm for tag
+Start-> initialize module as a tag-> listen for anchor coordinates-? calculate distances-> perform trilateration for identifying toy position.
+
+<img width="272" alt="Screen Shot 2023-05-04 at 2 57 14 PM" src="https://user-images.githubusercontent.com/54824917/236315646-704d5e0e-d620-41df-b052-879436ca41d4.png">
+
+<img width="294" alt="Screen Shot 2023-05-04 at 2 57 02 PM" src="https://user-images.githubusercontent.com/54824917/236315611-f4824e14-df75-4193-b2fc-8a7611f82acb.png">
+
+- This flow chart will be a good guide on how to program the tag
+- Akshay
+
+**3/19/2023**
+-  our current objective is to get the program ready and being able to ensure when we start testing as soon as we get all of our parts. We download the Arduino IDE and start getting all the requirements required for testing our PCB when it arrives. When testing our PCB we will use the MakerFab documentation regarding the ESP32 and DW1000 breakoutboards.
+
 **3/20/2023**
 - We were now under pressure to submit our PCB order. Although it had passed audit submission before we were unable to get in our order before Spring Break and the first order deadline. TA Zhang was busy on the 22nd date and as such we sent our PCB order to Vishal Dayalan to complete our order request. Because we had sent him the email in person he was able to acknowledge that he had received our email for the PCB order. Now we wait to get our PCB.
 <img width="638" alt="Screen Shot 2023-05-02 at 12 01 05 AM" src="https://user-images.githubusercontent.com/54824917/235582953-b7a82c3a-7445-4701-9a18-ee2ec49463a8.png">
@@ -95,7 +114,10 @@ Sample code of being able to take IMU data and print it into plots.
 - It is now 2 weeks until demo and we do not have anything concrete to show our TA or professors during demo and presentation. We take the initiative to buy dev kits which will have the IMU sensor suite and the ESP32 already pre-soldered onto PCBs. Using this we will not have to worry about soldering any of our parts. We will just have to ensure all parts have power and the right wires are connected to the right ports. We buy parts off of this [website](https://www.espressif.com/en/products/devkits). We had spent an extra 20$ on shipping so it would come in a week instead of 2. 
 
 **4/9/2023**
-- We had done more research on 
+- We had done more research on IMU and ESP32 programming. Below we can find an example of code we will be modifying to meet our own needs in the project. We will not utilize the pen features but will be writing the output to a secondary screen where we will be able to visualize the ball position on a football field. 
+
+<img width="388" alt="Screen Shot 2023-05-04 at 3 02 36 PM" src="https://user-images.githubusercontent.com/54824917/236316677-bd7d2c3a-5b3b-496c-ad75-56c327679fac.png">
+
 
 **4/21/2023**
 - Last round of PCB orders have arrived. We started looking at PCB oven usage and using the solder paste to attach the components but we are more occupied with working on the programming for the IMU and the ESP32. 
